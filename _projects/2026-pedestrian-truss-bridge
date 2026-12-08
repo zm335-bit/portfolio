@@ -6,6 +6,7 @@ technologies:
   - Statics
   - Mechanics of materials
 featured: false   # change to true to always show this project on your home page
+image: /assets/images/thermo-portfolio-image.png
 ---
 
 ## Project Summary
@@ -32,5 +33,10 @@ max vertical deflection
 
 The 30 kN load is distributed symmetrically among two longitudinal trusses. The design must be rigid, constructed from straight members connected by idealized pin joints and symmetrical about the centerline of the bridge.
 
+## Initial Design and Truss Geometry
 
+Some different trusses were considered for my design such as:
+
+---
+image: /assets/images/truss1.png 
 ---
