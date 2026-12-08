@@ -7,7 +7,7 @@ technologies:
   - Refrigeration Cycles
   - Property Table Analysis
 featured: false   # change to true to always show this project on your home page
-
+image: /assets/images/thermo-portfolio-image.png
 ---
 
 ## Project Overview
