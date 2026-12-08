@@ -1,0 +1,31 @@
+---
+layout: project
+title: Pedestrian Truss Bridge Design
+description: Class project creating a 12 meter pedestrian bridge
+technologies:
+  - Statics
+  - Mechanics of materials
+featured: false   # change to true to always show this project on your home page
+---
+
+## Project Summary
+
+-purpose
+-selected truss
+-selected material
+-final mass
+-max member stress and FOS
+-max vertical deflection
+
+## Design Requirements
+
+| Parameter | Requirement |
+|:---:|:---|
+| Bridge Span | 12 meters |
+| Bridge Width | 2 meters |
+| Truss Height | 2-3 meters |
+| Total Vertical Load | 30 kN |
+| Minimum Factor of Safety | 2 |
+| Maximum Deflection | 25 millimeters |
+| Supports | Pin and Roller |
+| Structural Configuration | Pin-jointed Truss |
