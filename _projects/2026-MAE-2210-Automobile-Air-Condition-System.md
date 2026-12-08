@@ -20,7 +20,15 @@ As part of a class project, I redesigned an automobile air-conditioning system t
 - Determine the operating conditions of the R-1234yf replacement.
 - Compare compressor power, mass flow rate, and cooling efficiency.
 
+### R-1234yf State Table
 
+| State | Description | Pressure (bar) | Temperature (°C) | Enthalpy (kJ/kg) | Entropy (kJ/kg·K) | Specific Volume (m³/kg) |
+|:---:|:---|---:|---:|---:|---:|---:|
+| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.52 | 1.5987 | 0.0482 |
+| 2s | Isentropic compressor outlet | 13.02 | — | 388.5875 | 1.5987 | — |
+| 2 | Actual compressor outlet | 13.02 | — | 395.943 | — | — |
+| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.85 | — | — |
+| 4 | Two-phase mixture, expansion valve outlet | 3.73 | 269.85 | — | — | — |
 
 ## Project Report
 
