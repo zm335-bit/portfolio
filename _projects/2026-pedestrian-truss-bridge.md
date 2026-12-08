@@ -57,3 +57,21 @@ I ultimately selected having a smaller pratt truss design. There are 13 members 
 ![Decided Truss](/portfolio/assets/images/finaltruss1.png)
 
 The arrangement of diagonal members distributes tension and compression, and is a relatively simple truss.
+
+## Structural Analysis
+
+It is important to ensure that the truss can support the required loading.
+
+### Loading and Support Reactions
+
+The truss has a total 15 kN load applied to it, and two support reactions. 
+
+![Support Reactions](/portfolio/assets/images/supportreactionstruss.png)
+
+Each reaction at the supports is 7.5 kN.
+
+### Member Force Analysis
+
+To analyze the forces for each member, I used the method of joints an double checked my work with the method of sections.
+
+![Method of Joints](/portfolio/assets/images/methodofjoints.png)
