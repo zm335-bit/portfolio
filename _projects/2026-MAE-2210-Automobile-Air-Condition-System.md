@@ -66,6 +66,10 @@ Using the calculated thermodynamic state properties, the following performance p
 | Condenser heat rejection (kW) | 8.29 | 8.4784 | +0.1884 |
 | Compressor inlet volumetric flow (m³/s) | 0.00283 | 0.00324 | +0.00041 |
 
+## Engineering Discussion
+
+Converting the system to R-1234yf requires several component adjustments due to differences in refrigerant properties. R-1234yf has a lower volumetric cooling capacity, requiring approximately 14.5% greater compressor displacement to maintain the same cooling capacity. Heat rejection increases from 8.29 kW to 8.48 kW, requiring sufficient condenser capacity to handle the additional heat. The higher refrigerant mass flow rate may require a larger valve flow capacity to prevent evaporator starvation. The lower COP of R-1234yf (3.286 vs. 3.63) increases compressor power requirements from 1.79 kW to 1.98 kW.
+
 ## Project Report
 
 [📄 View Full Thermodynamics Project Report]({{ '/assets/images/thermo-portfolio-project.pdf' | relative_url }})
