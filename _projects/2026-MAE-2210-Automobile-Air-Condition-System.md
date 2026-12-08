@@ -42,15 +42,29 @@ As part of a class project, I redesigned an automobile air-conditioning system t
 
 Using the calculated thermodynamic state properties, the following performance parameters were determined for the R-1234yf refrigeration cycle.
 
-| Parameter | Governing Equation | Result |
-|:---|:---|---:|
-| Refrigeration effect (kJ/kg) | $q_e = h_1-h_4$ | 96.67 |
-| Mass flow rate (kg/s) | $\dot{m} = \frac{\dot{Q}_e}{q_e}$ | 0.06724 |
-| Compressor power (kW) | $\dot{W}_c = \dot{m}(h_2-h_1)$ | 1.9784 |
-| Cooling COP | $COP_R = \frac{\dot{Q}_e}{\dot{W}_c}$ | 3.286 |
-| Condenser heat rejection (kW) | $\dot{Q}_c = \dot{Q}_e+\dot{W}_c$ | 8.4784 |
-| Compressor inlet volume flow (m³/s) | $\dot{V}_1 = \dot{m}v_1$ | 0.00324 |
+| Parameter | Result |
+|:---|---:|
+| Refrigeration effect (kJ/kg) | 96.67 |
+| Mass flow rate (kg/s) | 0.06724 |
+| Compressor power (kW) | 1.9784 |
+| Cooling COP | 3.286 |
+| Condenser heat rejection (kW) | 8.4784 |
+| Compressor inlet volume flow (m³/s) | 0.00324 |
 
+## Comparing Both Refrigerants 
+
+| Performance Parameter | R-134a | R-1234yf | Change |
+|:---|---:|---:|---:|
+| Evaporator pressure (bar) | 3.626 | 3.73 | +0.104 |
+| Evaporator temperature (°C) | 5 | 5 | 0 |
+| Condenser pressure (bar) | 13.189 | 13.02 | -0.169 |
+| Condenser temperature (°C) | 50 | 50 | 0 |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.67 | -32.53 |
+| Mass flow rate (kg/s) | 0.05031 | 0.06724 | +0.01693 |
+| Compressor power (kW) | 1.79 | 1.9784 | +0.1884 |
+| Cooling COP | 3.63 | 3.286 | -0.344 |
+| Condenser heat rejection (kW) | 8.29 | 8.4784 | +0.1884 |
+| Compressor inlet volumetric flow (m³/s) | 0.00283 | 0.00324 | +0.00041 |
 
 ## Project Report
 
