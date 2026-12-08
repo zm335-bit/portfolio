@@ -110,3 +110,33 @@ I decided to have cross sections on all the bars be solid square bars
 
 For tension members, 
 $\sigma$. = F/A
+
+For compression members, both material strength and buckling must be checked.
+Pcr = (pi^2 * E * I)/(Le)^2
+
+The factor of safety for buckling is Pcr/Papplied and for yielding is sigma(y)/sigma(applied)
+
+| Member | Cross Section (bxh) | Length |
+|:---|---:|---:|
+| AC = CF = GF = GB | 8 mm x 65 mm | 3.905 m |
+| AD = DF = HB = FH| 7.2 mm x 10 mm | 3 m |
+| CD = GH | 3 mm x 40 mm | 2.5 |
+| CE = EG | 4 mm x 75 mm | 3 m |
+| EF | 3 mm x 40 mm | 2.5 m |
+
+For members in compression, I decided on the cross section by making sure the moment of inertia was large enough for the factor of safety of 2.
+
+## Vertical Deflection Analysis
+
+The unit-load method was used to make sure the truss deflection was less than 25 mm. 
+
+![Unit Load Formula](/portfolio/assets/images/unitloadmethod.png)
+*Figure 8. Unit Load Formula.* 
+
+![Vertical Load Deflection](/portfolio/assets/images/vertdeflection.png)
+*Figure 8. Members and vertical load deflection.* 
+
+![Vertical Load Calculation](/portfolio/assets/images/vertcalc.png)
+*Figure 8. Vertical load deflection calculation.* 
+
+## Structural Weight
