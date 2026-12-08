@@ -40,3 +40,7 @@ Additional requirements include maintaining a rigid and symmetrical structure co
 Several truss configurations were considered as potential solutions for the bridge. Different arrangements of diagonal and vertical members influence how forces are distributed throughout the structure and affect the overall efficiency of the design.
 
 The initial configurations were evaluated based on structural efficiency, member-force distribution, and design simplicity.
+
+### Pratt Truss
+
+![Pratt Truss](/assets/images/truss1.png) 
