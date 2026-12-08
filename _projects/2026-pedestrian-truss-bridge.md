@@ -103,4 +103,10 @@ W_{\text{total}}=\sum_i \rho A_i L_i g
 
 ## Material and Member Verification 
 
-I decided to use structural steel with a max yield stress of 250 MPa, modulus of elasticity of 200 GPa and density of 7.860 kg/m^3
+I decided to use structural steel with a max yield stress of 250 MPa, modulus of elasticity of 200 GPa and density of 7.860 kg/m^3.
+I decided to have cross sections on all the bars be solid square bars
+
+### Member Stress and Factor of Safety
+
+For tension members, 
+$\sigma$. = F/A
