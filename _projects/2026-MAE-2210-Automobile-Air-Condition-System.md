@@ -38,6 +38,20 @@ As part of a class project, I redesigned an automobile air-conditioning system t
 | 3 | Saturated liquid, condenser outlet |
 | 4 | Two-phase mixture, expansion valve outlet |
 
+## R-1234yf System Performance Calculations
+
+Using the calculated thermodynamic state properties, the following performance parameters were determined for the R-1234yf refrigeration cycle.
+
+| Parameter | Governing Equation | Result |
+|:---|:---|---:|
+| Refrigeration effect (kJ/kg) | $q_e = h_1-h_4$ | 96.67 |
+| Mass flow rate (kg/s) | $\dot{m} = \frac{\dot{Q}_e}{q_e}$ | 0.06724 |
+| Compressor power (kW) | $\dot{W}_c = \dot{m}(h_2-h_1)$ | 1.9784 |
+| Cooling COP | $COP_R = \frac{\dot{Q}_e}{\dot{W}_c}$ | 3.286 |
+| Condenser heat rejection (kW) | $\dot{Q}_c = \dot{Q}_e+\dot{W}_c$ | 8.4784 |
+| Compressor inlet volume flow (m³/s) | $\dot{V}_1 = \dot{m}v_1$ | 0.00324 |
+
+
 ## Project Report
 
 [📄 View Full Thermodynamics Project Report]({{ '/assets/images/thermo-portfolio-project.pdf' | relative_url }})
