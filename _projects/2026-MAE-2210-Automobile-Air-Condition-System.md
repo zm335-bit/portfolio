@@ -19,7 +19,7 @@ As part of a class project, I redesigned an automobile air-conditioning system t
 - Analyze the baseline R-134a refrigeration cycle.
 - Determine the operating conditions of the R-1234yf replacement.
 - Compare compressor power, mass flow rate, and cooling efficiency.
----
+
 
 
 ## Project Report
