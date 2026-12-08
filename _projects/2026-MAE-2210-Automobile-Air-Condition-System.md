@@ -22,13 +22,21 @@ As part of a class project, I redesigned an automobile air-conditioning system t
 
 ### R-1234yf State Table
 
-| State | Description | Pressure (bar) | Temperature (°C) | Enthalpy (kJ/kg) | Entropy (kJ/kg·K) | Specific Volume (m³/kg) |
-|:---:|:---|---:|---:|---:|---:|---:|
-| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.52 | 1.5987 | 0.0482 |
-| 2s | Isentropic compressor outlet | 13.02 | — | 388.5875 | 1.5987 | — |
-| 2 | Actual compressor outlet | 13.02 | — | 395.943 | — | — |
-| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.85 | — | — |
-| 4 | Two-phase mixture, expansion valve outlet | 3.73 | 269.85 | — | — | — |
+| State | Pressure (bar) | Temperature (°C) | Enthalpy (kJ/kg) | Entropy (kJ/kg·K) | Specific Volume (m³/kg) |
+|:---:|---:|---:|---:|---:|---:|
+| 1 | 3.73 | 5 | 366.52 | 1.5987 | 0.0482 |
+| 2s | 13.02 | — | 388.5875 | 1.5987 | — |
+| 2 | 13.02 | — | 395.943 | — | — |
+| 3 | 13.02 | 50 | 269.85 | — | — |
+| 4 | 3.73 | — | 269.85 | — | — |
+
+| State | Description |
+|:---:|:---|
+| 1 | Saturated vapor, compressor inlet |
+| 2s | Isentropic compressor outlet |
+| 2 | Actual compressor outlet |
+| 3 | Saturated liquid, condenser outlet |
+| 4 | Two-phase mixture, expansion valve outlet |
 
 ## Project Report
 
