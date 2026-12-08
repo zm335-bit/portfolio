@@ -85,3 +85,12 @@ To analyze the forces for each member, I used the method of joints an double che
 
 ![Method of Sections](/portfolio/assets/images/methodofsections.png)
 *Figure 6. rough sketch of method of sections.*
+
+| Member | Axial Force (kN) | Type |
+|:---|---:|---:|
+| AC = CF = GF = GB | 11.715 | C |
+| AD = DF = HB = FH| 9 | T |
+| CD = GH | 0 | - |
+| CE = EG | 18 | C |
+| EF | 15 | C |
+
