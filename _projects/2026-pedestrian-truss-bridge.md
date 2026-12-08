@@ -43,7 +43,7 @@ The initial configurations were evaluated based on structural efficiency, member
 
 ### Pratt Truss
 
-![Pratt Truss](/assets/images/truss1.png)
+![Pratt Truss](/portfolio/assets/images/truss1.png)
 
 ### Smaller Pratt Truss
 
