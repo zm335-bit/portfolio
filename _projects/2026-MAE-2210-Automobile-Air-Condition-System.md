@@ -14,3 +14,12 @@ featured: false   # change to true to always show this project on your home page
   height="700px"
   style="border: 1px solid #ddd;">
 </iframe>
+## Project Report
+
+[View Full Thermodynamics Project Report]({{ '/assets/pdfs/thermo-portfolio-project.pdf' | relative_url }})
+
+<iframe
+  src="{{ '/assets/pdfs/thermo-portfolio-project.pdf' | relative_url }}"
+  width="100%"
+  height="700px">
+</iframe>
