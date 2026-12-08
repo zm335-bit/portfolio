@@ -44,17 +44,19 @@ The initial configurations were evaluated based on structural efficiency, member
 ### Pratt Truss
 
 ![Pratt Truss](/portfolio/assets/images/truss1.png)
+*Figure 1. Pratt truss configuration.*
 
 ### Smaller Pratt Truss
 
 ![Smaller Pratt Truss](/portfolio/assets/images/truss2.png)
-
+*Figure 2. Drawn smaller truss configuration.*
 
 I ultimately selected having a smaller pratt truss design. There are 13 members per truss and 8 pins. I decided to have my truss be 2.5 meters tall and have each member on the bottom be 3 meters long. The diagonal members are all 3.905 meters long. 
 
 ### Decided Design
 
 ![Decided Truss](/portfolio/assets/images/finaltruss1.png)
+*Figure 3. Decided truss configuration.*
 
 The arrangement of diagonal members distributes tension and compression, and is a relatively simple truss.
 
@@ -67,6 +69,7 @@ It is important to ensure that the truss can support the required loading.
 The truss has a total 15 kN load applied to it, and two support reactions. 
 
 ![Support Reactions](/portfolio/assets/images/supportreactionstruss.png)
+*Figure 4. Support reactions drawing.*
 
 Each reaction at the supports is 7.5 kN.
 
@@ -75,3 +78,10 @@ Each reaction at the supports is 7.5 kN.
 To analyze the forces for each member, I used the method of joints an double checked my work with the method of sections.
 
 ![Method of Joints](/portfolio/assets/images/methodofjoints.png)
+*Figure 5. Exploded view of members and joints.*
+
+![Joints formulas](/portfolio/assets/images/jointsformulas.png)
+*Figure 6. Calculated forces.*
+
+![Method of Sections](/portfolio/assets/images/methodofsections.png)
+*Figure 6. rough sketch of method of sections.*
