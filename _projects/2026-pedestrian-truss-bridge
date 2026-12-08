@@ -1,42 +1,42 @@
 ---
 layout: project
 title: Pedestrian Truss Bridge Design
-description: Class project creating a 12 meter pedestrian bridge
+description: Design and optimization of a lightweight 12-meter pedestrian truss bridge.
 technologies:
   - Statics
-  - Mechanics of materials
-featured: false   # change to true to always show this project on your home page
+  - Mechanics of Materials
+  - Structural Analysis
+featured: false
 image: /assets/images/thermo-portfolio-image.png
 ---
 
 ## Project Summary
 
-purpose
-selected truss
-selected material
-final mass
-max member stress and FOS
-max vertical deflection
+The objective of this project is to design a lightweight pedestrian truss bridge spanning a 12-meter gorge in Ithaca, NY. The bridge must safely support a maximum vertical pedestrian load of 30 kN while minimizing the amount of material required for construction.
+
+The design process involves evaluating different truss configurations, analyzing internal member forces, and selecting appropriate materials and cross-sectional dimensions. The final design will be evaluated based on its structural strength, stability, vertical deflection, and total weight.
 
 ## Design Requirements
 
-| Parameter | Requirement |
-|:---:|:---|
-| Bridge Span | 12 meters |
-| Bridge Width | 2 meters |
-| Truss Height | 2-3 meters |
-| Total Vertical Load | 30 kN |
-| Minimum Factor of Safety | 2 |
-| Maximum Deflection | 25 millimeters |
-| Supports | Pin and Roller |
-| Structural Configuration | Pin-jointed Truss |
+The proposed bridge must satisfy the following specifications:
 
-The 30 kN load is distributed symmetrically among two longitudinal trusses. The design must be rigid, constructed from straight members connected by idealized pin joints and symmetrical about the centerline of the bridge.
+| Parameter | Requirement |
+|:---|---:|
+| Bridge span | 12 m |
+| Bridge width | 2 m |
+| Truss height | 2–3 m |
+| Maximum vertical load | 30 kN |
+| Minimum factor of safety | 2.0 |
+| Maximum vertical deflection | 25 mm |
+| Support conditions | Pin and roller |
+| Structural configuration | Planar, pin-jointed truss |
+
+The 30 kN pedestrian load is distributed equally between the two longitudinal trusses, resulting in a 15 kN vertical load carried by each truss. The self-weight of the structural members must also be included in the final design verification.
+
+Additional requirements include maintaining a rigid and symmetrical structure composed of straight members connected through idealized pin joints.
 
 ## Initial Design and Truss Geometry
 
-Some different trusses were considered for my design such as:
+Several truss configurations were considered as potential solutions for the bridge. Different arrangements of diagonal and vertical members influence how forces are distributed throughout the structure and affect the overall efficiency of the design.
 
----
-image: /assets/images/truss1.png 
----
+The initial configurations were evaluated based on structural efficiency, member-force distribution, and design simplicity.
