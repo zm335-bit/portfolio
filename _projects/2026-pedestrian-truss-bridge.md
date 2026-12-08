@@ -84,7 +84,7 @@ To analyze the forces for each member, I used the method of joints an double che
 *Figure 6. Calculated forces.*
 
 ![Method of Sections](/portfolio/assets/images/methodofsections.png)
-*Figure 6. rough sketch of method of sections.*
+*Figure 7. rough sketch of method of sections.*
 
 | Member | Axial Force (kN) | Type |
 |:---|---:|---:|
@@ -94,3 +94,13 @@ To analyze the forces for each member, I used the method of joints an double che
 | CE = EG | 18 | C |
 | EF | 15 | C |
 
+### Self Weight Considerations
+
+The weight of the members themselves were also considered into the loading analysis. 
+\[
+W_{\text{total}}=\sum_i \rho A_i L_i g
+\]
+
+## Material and Member Verification 
+
+I decided to use structural steel with a max yield stress of 250 MPa, modulus of elasticity of 200 GPa and density of 7.860 kg/m^3
