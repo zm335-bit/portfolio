@@ -140,3 +140,6 @@ The unit-load method was used to make sure the truss deflection was less than 25
 *Figure 8. Vertical load deflection calculation.* 
 
 ## Structural Weight
+Each member was chosen with a cross sectional area to be strong enough to hold up against applied forces, with the intention to minimize the weight.
+
+The total structural mass is calculation by multiplying density, cross sectional area, and length.
