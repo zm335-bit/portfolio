@@ -47,4 +47,13 @@ The initial configurations were evaluated based on structural efficiency, member
 
 ### Smaller Pratt Truss
 
-![Smaller Pratt Truss](/assets/images/truss2.png)
+![Smaller Pratt Truss](/portfolio/assets/images/truss2.png)
+
+
+I ultimately selected having a smaller pratt truss design. There are 13 members per truss and 8 pins. I decided to have my truss be 2.5 meters tall and have each member on the bottom be 3 meters long. The diagonal members are all 3.905 meters long. 
+
+### Decided Design
+
+![Decided Truss](/portfolio/assets/images/finaltruss1.png)
+
+The arrangement of diagonal members distributes tension and compression, and is a relatively simple truss.
