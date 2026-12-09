@@ -103,7 +103,7 @@ W_{\text{total}}=\sum_i \rho A_i L_i g
 
 ## Material and Member Verification 
 
-I decided to use structural steel with a max yield stress of 250 MPa, modulus of elasticity of 200 GPa and density of 7.860 kg/m^3.
+I decided to use structural steel with a max yield stress of 250 MPa, modulus of elasticity of 200 GPa and density of 7,860 kg/m^3.
 I decided to have cross sections on all the bars be solid square bars
 
 ### Member Stress and Factor of Safety
@@ -146,11 +146,13 @@ The total structural mass is calculation by multiplying density, cross sectional
 
 | Member | Length | Cross-Section | Weight |
 |:---|---:|---:|
-| AC = CF = GF = GB | 3.905 N | 4 mm x 85 mm | 0.010436 N |
-| AD = DF = HB = FH| 3 m | 7.2 mm x 10 mm | 0.00167 N |
-| CD = GH | 2.5 m | 7.2 mm x 10 mm | 0.01415 N |
-| CE = EG | 3 m | 4 mm x 75 mm | 0.007074 N |
-| EF | 2.5 m | 3 mm x 40 mm | 0.00167 N |
+| AC = CF = GF = GB | 3.905 m | 4 mm x 85 mm | 10.436 N |
+| AD = DF = HB = FH| 3 m | 7.2 mm x 10 mm | 1.698 N |
+| CD = GH | 2.5 m | 7.2 mm x 10 mm | 1.4148 N |
+| CE = EG | 3 m | 4 mm x 75 mm | 7.074 N |
+| EF | 2.5 m | 3 mm x 40 mm | 3.358 N |
+
+Additional 68.872 N, which is still under maximum load with factor of safety
 
 ## Final Design
 
