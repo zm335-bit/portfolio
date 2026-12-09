@@ -118,7 +118,7 @@ The factor of safety for buckling is Pcr/Papplied and for yielding is sigma(y)/s
 
 | Member | Cross Section (bxh) | Length |
 |:---|---:|---:|
-| AC = CF = GF = GB | 8 mm x 65 mm | 3.905 m |
+| AC = CF = GF = GB | 4 mm x 85 mm | 3.905 m |
 | AD = DF = HB = FH| 7.2 mm x 10 mm | 3 m |
 | CD = GH | 3 mm x 40 mm | 2.5 |
 | CE = EG | 4 mm x 75 mm | 3 m |
@@ -147,7 +147,7 @@ The total structural mass is calculation by multiplying density, cross sectional
 | Member | Length | Cross-Section | Weight |
 |:---|---:|---:|
 | AC = CF = GF = GB | 3.905 N | 4 mm x 85 mm | 0.010436 N |
-| AD = DF = HB = FH| 3 m | 4 mm x 85 mm | 0.00167 N |
+| AD = DF = HB = FH| 3 m | 7.2 mm x 10 mm | 0.00167 N |
 | CD = GH | 2.5 m | 7.2 mm x 10 mm | 0.01415 N |
 | CE = EG | 3 m | 4 mm x 75 mm | 0.007074 N |
 | EF | 2.5 m | 3 mm x 40 mm | 0.00167 N |
