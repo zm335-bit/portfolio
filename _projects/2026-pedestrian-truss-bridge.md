@@ -7,7 +7,7 @@ technologies:
   - Mechanics of Materials
   - Structural Analysis
 featured: false
-image: /assets/images/thermo-portfolio-image.png
+image: /assets/images/finaltruss4.png
 ---
 
 ## Project Summary
@@ -134,12 +134,28 @@ The unit-load method was used to make sure the truss deflection was less than 25
 *Figure 8. Unit Load Formula.* 
 
 ![Vertical Load Deflection](/portfolio/assets/images/vertdeflection.png)
-*Figure 8. Members and vertical load deflection.* 
+*Figure 9. Members and vertical load deflection.* 
 
 ![Vertical Load Calculation](/portfolio/assets/images/vertcalc.png)
-*Figure 8. Vertical load deflection calculation.* 
+*Figure 10. Vertical load deflection calculation.* 
 
 ## Structural Weight
 Each member was chosen with a cross sectional area to be strong enough to hold up against applied forces, with the intention to minimize the weight.
 
 The total structural mass is calculation by multiplying density, cross sectional area, and length.
+
+| Member | Length | Cross-Section | Weight |
+|:---|---:|---:|
+| AC = CF = GF = GB | 3.905 N | 4 mm x 85 mm | 0.010436 N |
+| AD = DF = HB = FH| 3 m | 4 mm x 85 mm | 0.00167 N |
+| CD = GH | 2.5 m | 7.2 mm x 10 mm | 0.01415 N |
+| CE = EG | 3 m | 4 mm x 75 mm | 0.007074 N |
+| EF | 2.5 m | 3 mm x 40 mm | 0.00167 N |
+
+## Final Design
+
+![final 2](/portfolio/assets/images/finaltruss2.png)
+*Figure 11. Final Design.* 
+
+![Final 3](/portfolio/assets/images/finaltruss3.png)
+*Figure 12. Final Design.* 
