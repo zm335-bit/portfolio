@@ -161,3 +161,12 @@ Additional 68.872 N, which is still under maximum load with factor of safety
 
 ![Final 3](/portfolio/assets/images/finaltruss3.png)
 *Figure 12. Final Design.* 
+
+## Full Calculations 
+[📄 View Full Statics report]({{ '/assets/readme/statics-portfolio-fin.pdf' | relative_url }})
+
+<iframe
+  src="{{ '/assets/readme/statics-portfolio-fin' | relative_url }}"
+  width="100%"
+  height="700px">
+</iframe>
